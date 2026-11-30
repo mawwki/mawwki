@@ -1,0 +1,359 @@
+{
+ "key": "1c30a550",
+ "stars": 3,
+ "contributions": 166,
+ "repos": 15,
+ "followers": 1,
+ "languages": [
+  [
+   "C++",
+   41877429
+  ],
+  [
+   "Python",
+   2511445
+  ],
+  [
+   "JavaScript",
+   695444
+  ],
+  [
+   "TypeScript",
+   428396
+  ],
+  [
+   "Objective-C++",
+   279293
+  ],
+  [
+   "HTML",
+   263796
+  ],
+  [
+   "CMake",
+   251278
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 2,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 7,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 30,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 4,
+  "longest": 4
+ },
+ "pins": [
+  {
+   "name": "yandex-lms-vscode",
+   "url": "https://github.com/mawwki/yandex-lms-vscode",
+   "text": "Задания и уроки Яндекс LMS прямо в VS Code: условие слева, код справа, отправка решения одной кнопкой, ИИ-помощник, проверка PEP 8",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "ai",
+    "education",
+    "lms",
+    "python",
+    "vscode-extension",
+    "yandex"
+   ]
+  },
+  {
+   "name": "MawGram",
+   "url": "https://github.com/mawwki/MawGram",
+   "text": "MawGram — custom Telegram Desktop fork (exDesktop based)",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "fastgram",
+   "url": "https://github.com/mawwki/fastgram",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "pyqt6-ui-skills",
+   "url": "https://github.com/mawwki/pyqt6-ui-skills",
+   "text": "PyQt6/PySide6 UI skills: macOS, Material Design 3 and glassmorphism app templates for AI agents",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "glassmorphism",
+    "macos",
+    "material-design",
+    "pyqt",
+    "pyqt6",
+    "pyside6",
+    "skills",
+    "ui"
+   ]
+  },
+  {
+   "name": "AI-Sidebar",
+   "url": "https://github.com/mawwki/AI-Sidebar",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "izbrannoe-plus",
+   "url": "https://github.com/mawwki/izbrannoe-plus",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "MawGram",
+   "url": "https://github.com/mawwki/MawGram",
+   "text": "MawGram — custom Telegram Desktop fork (exDesktop based)",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "yandex-lms-vscode",
+   "url": "https://github.com/mawwki/yandex-lms-vscode",
+   "text": "Задания и уроки Яндекс LMS прямо в VS Code: условие слева, код справа, отправка решения одной кнопкой, ИИ-помощник, проверка PEP 8",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "ai",
+    "education",
+    "lms",
+    "python",
+    "vscode-extension",
+    "yandex"
+   ]
+  },
+  {
+   "name": "fastgram",
+   "url": "https://github.com/mawwki/fastgram",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "mawwki",
+   "url": "https://github.com/mawwki/mawwki",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "lib_ui",
+   "url": "https://github.com/mawwki/lib_ui",
+   "text": "GUI controls library.",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "android-mirror",
+   "url": "https://github.com/mawwki/android-mirror",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "izbrannoe-plus",
+   "url": "https://github.com/mawwki/izbrannoe-plus",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "pyqt6-ui-skills",
+   "url": "https://github.com/mawwki/pyqt6-ui-skills",
+   "text": "PyQt6/PySide6 UI skills: macOS, Material Design 3 and glassmorphism app templates for AI agents",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "glassmorphism",
+    "macos",
+    "material-design",
+    "pyqt",
+    "pyqt6",
+    "pyside6",
+    "skills",
+    "ui"
+   ]
+  },
+  {
+   "name": "webapp-creator",
+   "url": "https://github.com/mawwki/webapp-creator",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "AI-Sidebar",
+   "url": "https://github.com/mawwki/AI-Sidebar",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "flowex-ai",
+   "url": "https://github.com/mawwki/flowex-ai",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Test",
+   "url": "https://github.com/mawwki/Test",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "CatOrBread",
+   "url": "https://github.com/mawwki/CatOrBread",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "mineworld",
+   "url": "https://github.com/mawwki/mineworld",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "site",
+   "url": "https://github.com/mawwki/site",
+   "text": "dfkpgldfkpoglkd",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  }
+ ]
+}
