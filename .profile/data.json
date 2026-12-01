@@ -1,13 +1,13 @@
 {
- "key": "1c30a550",
+ "key": "aa1ddd8d",
  "stars": 3,
- "contributions": 166,
+ "contributions": 168,
  "repos": 15,
  "followers": 1,
  "languages": [
   [
    "C++",
-   41877429
+   41902803
   ],
   [
    "Python",
@@ -31,7 +31,7 @@
   ],
   [
    "CMake",
-   251278
+   251277
   ]
  ],
  "days": [
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 8,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
