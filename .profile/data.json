@@ -1,17 +1,29 @@
 {
- "key": "81d252ed",
+ "key": "e962fd81",
  "stars": 5,
- "contributions": 201,
- "repos": 15,
+ "contributions": 205,
+ "repos": 16,
  "followers": 1,
  "languages": [
   [
+   "Java",
+   80957368
+  ],
+  [
    "C++",
-   42358048
+   71101048
+  ],
+  [
+   "C",
+   12970507
   ],
   [
    "Python",
-   2527185
+   3284819
+  ],
+  [
+   "Kotlin",
+   2585049
   ],
   [
    "JavaScript",
@@ -20,18 +32,6 @@
   [
    "TypeScript",
    428396
-  ],
-  [
-   "Objective-C++",
-   279293
-  ],
-  [
-   "HTML",
-   263796
-  ],
-  [
-   "CMake",
-   252748
   ]
  ],
  "days": [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 9,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 9
  },
  "pins": [
@@ -244,6 +244,15 @@
    "fork": false,
    "stars": 1,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "MawGram-Android",
+   "url": "https://github.com/mawwki/MawGram-Android",
+   "text": "MawGram for Android — Liquid Glass + Material 3 Expressive Telegram client (exteraGram based)",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
    "topics": []
   },
   {
