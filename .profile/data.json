@@ -1,17 +1,17 @@
 {
- "key": "f8fc04dd",
- "stars": 15,
- "contributions": 223,
- "repos": 16,
+ "key": "8b79525a",
+ "stars": 28,
+ "contributions": 294,
+ "repos": 17,
  "followers": 2,
  "languages": [
   [
-   "Java",
-   80962546
+   "C++",
+   113802840
   ],
   [
-   "C++",
-   71272920
+   "Java",
+   80962546
   ],
   [
    "C",
@@ -19,7 +19,7 @@
   ],
   [
    "Python",
-   3340001
+   5244769
   ],
   [
    "Kotlin",
@@ -27,47 +27,47 @@
   ],
   [
    "JavaScript",
-   695444
+   737493
   ],
   [
-   "TypeScript",
-   428396
+   "CMake",
+   633731
   ]
  ],
  "days": [
   [
    {
-    "c": 7,
+    "c": 13,
     "day": 29,
     "today": false
    },
    {
-    "c": 8,
+    "c": 13,
     "day": 30,
     "today": false
    },
    {
-    "c": 6,
+    "c": 12,
     "day": 1,
     "today": false
    },
    {
-    "c": 5,
+    "c": 10,
     "day": 2,
     "today": false
    },
    {
-    "c": 4,
+    "c": 8,
     "day": 3,
     "today": false
    },
    {
-    "c": 13,
+    "c": 26,
     "day": 4,
     "today": false
    },
    {
-    "c": 5,
+    "c": 10,
     "day": 5,
     "today": false
    }
@@ -79,7 +79,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 7,
     "today": false
    },
@@ -89,12 +89,12 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 10,
     "day": 9,
     "today": false
    },
    {
-    "c": 14,
+    "c": 26,
     "day": 10,
     "today": false
    },
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 1,
+    "c": 4,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -149,7 +153,7 @@
    "url": "https://github.com/mawwki/MawGram",
    "text": "MawGram — custom Telegram Desktop fork (exDesktop based)",
    "fork": false,
-   "stars": 13,
+   "stars": 26,
    "language": "C++",
    "topics": []
   },
@@ -205,7 +209,7 @@
    "url": "https://github.com/mawwki/MawGram",
    "text": "MawGram — custom Telegram Desktop fork (exDesktop based)",
    "fork": false,
-   "stars": 13,
+   "stars": 26,
    "language": "C++",
    "topics": []
   },
@@ -232,6 +236,15 @@
    "fork": false,
    "stars": 1,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "MawGram-dev",
+   "url": "https://github.com/mawwki/MawGram-dev",
+   "text": "MawGram: репозиторий команды разработчиков (PR -> модерация -> основной клиент)",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
    "topics": []
   },
   {
