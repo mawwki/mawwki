@@ -1,13 +1,13 @@
 {
- "key": "d6448d02",
- "stars": 41,
+ "key": "b375993b",
+ "stars": 49,
  "contributions": 297,
  "repos": 17,
  "followers": 2,
  "languages": [
   [
    "C++",
-   113814435
+   113820278
   ],
   [
    "Java",
@@ -118,9 +118,13 @@
    {
     "c": 2,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -153,7 +157,7 @@
    "url": "https://github.com/mawwki/MawGram",
    "text": "MawGram — custom Telegram Desktop fork (exDesktop based)",
    "fork": false,
-   "stars": 39,
+   "stars": 47,
    "language": "C++",
    "topics": []
   },
@@ -209,7 +213,7 @@
    "url": "https://github.com/mawwki/MawGram",
    "text": "MawGram — custom Telegram Desktop fork (exDesktop based)",
    "fork": false,
-   "stars": 39,
+   "stars": 47,
    "language": "C++",
    "topics": []
   },
