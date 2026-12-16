@@ -1,17 +1,17 @@
 {
- "key": "2451e57e",
- "stars": 50,
- "contributions": 302,
+ "key": "66f146d4",
+ "stars": 54,
+ "contributions": 309,
  "repos": 17,
  "followers": 2,
  "languages": [
   [
    "C++",
-   113884632
+   113904716
   ],
   [
    "Java",
-   80962932
+   80977201
   ],
   [
    "C",
@@ -23,7 +23,7 @@
   ],
   [
    "Kotlin",
-   2673239
+   2710563
   ],
   [
    "JavaScript",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 10,
     "day": 16,
     "today": true
    },
@@ -161,7 +161,7 @@
    "url": "https://github.com/mawwki/MawGram",
    "text": "MawGram — custom Telegram Desktop fork (exDesktop based)",
    "fork": false,
-   "stars": 48,
+   "stars": 51,
    "language": "C++",
    "topics": []
   },
@@ -206,7 +206,7 @@
    "url": "https://github.com/mawwki/izbrannoe-plus",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Python",
    "topics": []
   }
@@ -217,8 +217,17 @@
    "url": "https://github.com/mawwki/MawGram",
    "text": "MawGram — custom Telegram Desktop fork (exDesktop based)",
    "fork": false,
-   "stars": 48,
+   "stars": 51,
    "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "izbrannoe-plus",
+   "url": "https://github.com/mawwki/izbrannoe-plus",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
    "topics": []
   },
   {
@@ -289,15 +298,6 @@
    "fork": false,
    "stars": 0,
    "language": "Java",
-   "topics": []
-  },
-  {
-   "name": "izbrannoe-plus",
-   "url": "https://github.com/mawwki/izbrannoe-plus",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
    "topics": []
   },
   {
