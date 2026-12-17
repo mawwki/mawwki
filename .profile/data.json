@@ -1,13 +1,13 @@
 {
- "key": "66f146d4",
+ "key": "3ebcf7ad",
  "stars": 54,
  "contributions": 309,
  "repos": 17,
- "followers": 2,
+ "followers": 3,
  "languages": [
   [
    "C++",
-   113904716
+   113904731
   ],
   [
    "Java",
@@ -128,9 +128,13 @@
    {
     "c": 10,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
