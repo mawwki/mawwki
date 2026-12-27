@@ -1,6 +1,6 @@
 {
- "key": "c300e2d1",
- "stars": 77,
+ "key": "a938b43",
+ "stars": 79,
  "contributions": 329,
  "repos": 17,
  "followers": 6,
@@ -149,7 +149,7 @@
    "url": "https://github.com/mawwki/MawGram",
    "text": "MawGram — custom Telegram Desktop fork (exDesktop based)",
    "fork": false,
-   "stars": 74,
+   "stars": 75,
    "language": "C++",
    "topics": []
   },
@@ -167,7 +167,7 @@
    "url": "https://github.com/mawwki/pyqt6-ui-skills",
    "text": "PyQt6/PySide6 UI skills: macOS, Material Design 3 and glassmorphism app templates for AI agents",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Python",
    "topics": [
     "glassmorphism",
@@ -205,7 +205,7 @@
    "url": "https://github.com/mawwki/MawGram",
    "text": "MawGram — custom Telegram Desktop fork (exDesktop based)",
    "fork": false,
-   "stars": 74,
+   "stars": 75,
    "language": "C++",
    "topics": []
   },
@@ -217,6 +217,24 @@
    "stars": 1,
    "language": "Python",
    "topics": []
+  },
+  {
+   "name": "pyqt6-ui-skills",
+   "url": "https://github.com/mawwki/pyqt6-ui-skills",
+   "text": "PyQt6/PySide6 UI skills: macOS, Material Design 3 and glassmorphism app templates for AI agents",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "glassmorphism",
+    "macos",
+    "material-design",
+    "pyqt",
+    "pyqt6",
+    "pyside6",
+    "skills",
+    "ui"
+   ]
   },
   {
    "name": "yandex-lms-vscode",
@@ -287,24 +305,6 @@
    "stars": 0,
    "language": "Java",
    "topics": []
-  },
-  {
-   "name": "pyqt6-ui-skills",
-   "url": "https://github.com/mawwki/pyqt6-ui-skills",
-   "text": "PyQt6/PySide6 UI skills: macOS, Material Design 3 and glassmorphism app templates for AI agents",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "glassmorphism",
-    "macos",
-    "material-design",
-    "pyqt",
-    "pyqt6",
-    "pyside6",
-    "skills",
-    "ui"
-   ]
   },
   {
    "name": "webapp-creator",
