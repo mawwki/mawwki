@@ -1,9 +1,9 @@
 {
- "key": "8c304bb5",
- "stars": 80,
+ "key": "8ebe438e",
+ "stars": 96,
  "contributions": 329,
  "repos": 17,
- "followers": 7,
+ "followers": 8,
  "languages": [
   [
    "C++",
@@ -145,7 +145,7 @@
    "url": "https://github.com/mawwki/yandex-lms-vscode",
    "text": "Задания и уроки Яндекс LMS прямо в VS Code: условие слева, код справа, отправка решения одной кнопкой, ИИ-помощник, проверка PEP 8",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "JavaScript",
    "topics": [
     "ai",
@@ -161,7 +161,7 @@
    "url": "https://github.com/mawwki/MawGram",
    "text": "MawGram — custom Telegram Desktop fork (exDesktop based)",
    "fork": false,
-   "stars": 76,
+   "stars": 77,
    "language": "C++",
    "topics": []
   },
@@ -170,7 +170,7 @@
    "url": "https://github.com/mawwki/fastgram",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": []
   },
@@ -179,7 +179,7 @@
    "url": "https://github.com/mawwki/pyqt6-ui-skills",
    "text": "PyQt6/PySide6 UI skills: macOS, Material Design 3 and glassmorphism app templates for AI agents",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": [
     "glassmorphism",
@@ -197,7 +197,7 @@
    "url": "https://github.com/mawwki/AI-Sidebar",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "C#",
    "topics": []
   },
@@ -206,7 +206,7 @@
    "url": "https://github.com/mawwki/izbrannoe-plus",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": []
   }
@@ -217,7 +217,7 @@
    "url": "https://github.com/mawwki/MawGram",
    "text": "MawGram — custom Telegram Desktop fork (exDesktop based)",
    "fork": false,
-   "stars": 76,
+   "stars": 77,
    "language": "C++",
    "topics": []
   },
@@ -226,7 +226,7 @@
    "url": "https://github.com/mawwki/izbrannoe-plus",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": []
   },
@@ -235,7 +235,7 @@
    "url": "https://github.com/mawwki/pyqt6-ui-skills",
    "text": "PyQt6/PySide6 UI skills: macOS, Material Design 3 and glassmorphism app templates for AI agents",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": [
     "glassmorphism",
@@ -253,7 +253,7 @@
    "url": "https://github.com/mawwki/yandex-lms-vscode",
    "text": "Задания и уроки Яндекс LMS прямо в VS Code: условие слева, код справа, отправка решения одной кнопкой, ИИ-помощник, проверка PEP 8",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "JavaScript",
    "topics": [
     "ai",
@@ -269,7 +269,7 @@
    "url": "https://github.com/mawwki/fastgram",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": []
   },
@@ -278,7 +278,7 @@
    "url": "https://github.com/mawwki/MawGram-dev",
    "text": "MawGram: репозиторий команды разработчиков (PR -> модерация -> основной клиент)",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "C++",
    "topics": []
   },
@@ -287,7 +287,7 @@
    "url": "https://github.com/mawwki/MawGram-Android",
    "text": "MawGram for Android — Liquid Glass + Material 3 Expressive Telegram client (exteraGram based)",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Java",
    "topics": []
   },
@@ -296,7 +296,7 @@
    "url": "https://github.com/mawwki/mawwki",
    "text": "My GitHub profile",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": null,
    "topics": []
   },
@@ -305,7 +305,7 @@
    "url": "https://github.com/mawwki/lib_ui",
    "text": "GUI controls library.",
    "fork": true,
-   "stars": 0,
+   "stars": 1,
    "language": "C++",
    "topics": []
   },
@@ -314,7 +314,7 @@
    "url": "https://github.com/mawwki/android-mirror",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Java",
    "topics": []
   },
@@ -323,7 +323,7 @@
    "url": "https://github.com/mawwki/webapp-creator",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": null,
    "topics": []
   },
@@ -332,7 +332,7 @@
    "url": "https://github.com/mawwki/AI-Sidebar",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "C#",
    "topics": []
   },
@@ -341,7 +341,7 @@
    "url": "https://github.com/mawwki/flowex-ai",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "TypeScript",
    "topics": []
   },
@@ -350,7 +350,7 @@
    "url": "https://github.com/mawwki/Test",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": null,
    "topics": []
   },
@@ -359,7 +359,7 @@
    "url": "https://github.com/mawwki/CatOrBread",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Python",
    "topics": []
   },
@@ -368,7 +368,7 @@
    "url": "https://github.com/mawwki/mineworld",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "HTML",
    "topics": []
   },
@@ -377,7 +377,7 @@
    "url": "https://github.com/mawwki/site",
    "text": "dfkpgldfkpoglkd",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Python",
    "topics": []
   }
